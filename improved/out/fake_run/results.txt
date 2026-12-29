@@ -1,0 +1,17 @@
+employees: 265; by group: {1: 64, 2: 69, 3: 66, 4: 66}
+group 1 mean job performance: 11184.019
+group 2 mean job performance: 12092.222
+group 3 mean job performance: 10020.298
+group 4 mean job performance: 10633.945
+deployment effect: AI-generated 11655.192, human-generated 10327.121, percent 12.86
+disclosure effect: disclosed as AI 10593.207, disclosed as human 11379.287, percent -6.91
+G1_vs_G3: 11.61 percent
+G2_vs_G4: 13.71 percent
+G1_vs_G2: -7.51 percent
+G3_vs_G4: -5.77 percent
+Table 2 col 1 (ai_generated, level): 1518.319 (SE 69.039), R2 0.889, N 265
+Table 2 col 2 (ai_generated, log): 0.139 (SE 0.007), R2 0.884, N 265
+Table 2 col 3 (ai_generated, difference): 1528.347 (SE 69.045), R2 0.678, N 265
+Table 2 col 4 (disclosed_ai, level): -431.507 (SE 114.250), R2 0.682, N 265
+Table 2 col 5 (disclosed_ai, log): -0.039 (SE 0.011), R2 0.678, N 265
+Table 2 col 6 (disclosed_ai, difference): -376.687 (SE 115.055), R2 0.065, N 265

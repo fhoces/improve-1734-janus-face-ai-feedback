@@ -1,0 +1,11 @@
+id	choice	default	options	place in the paper
+C1	experiment start date and window	start date set in code/settings.json; 30 days from it; prior month = the 30 days before	any date	not printed; Table 1 notes a and b give "the month before the experiment" and "the 30-day experiment period"
+C2	a blank daily amount	drop (mean over days with a record)	zero	not printed; Table 1 note b: "average daily collection amount"
+C3	pooling of two groups	over employees (weights each group by its size)	mean of the two group means	Section 4.2; only the default gives the printed pooled means from the printed group means and sizes
+C4	type of robust standard error	HC1	HC0, HC2, HC3	Equation 1: "heteroscedasticity-robust standard error"; type and software not printed
+C5	education as one number (1 or 2)	fixed	none	Table 1 note a; Table 2 prints one coefficient
+C6	indicators of pre-experiment managers	one per manager in the file, one left out	none	Section 3.2 last paragraph, Section 4.2; number of managers not printed
+C7	log in Table 2 columns 2 and 5	natural log	none	Section 4.2
+C8	column 3 and 6 (difference) without prior performance as a regressor	fixed	none	Table 2: the cell is blank in columns 3 and 6
+C9	randomization check	one-way ANOVA F (prior performance, age, education, tenure), chi-square without continuity correction (prior call-centre work)	none	Section 3.3, Table 1 Panel B
+C10	records with more than one row for an employee and day	stop the run	sum the rows per day first (not coded)	not printed; Table 1 note b: "average daily collection amount"; the steps read one row per employee and day

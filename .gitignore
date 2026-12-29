@@ -1,0 +1,7 @@
+__pycache__/
+*.pdf
+*.zip
+*.docx
+improved/inputs/*.csv
+improved/test/fake_inputs/
+improved/test/fake_truth.json

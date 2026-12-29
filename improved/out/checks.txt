@@ -1,0 +1,44 @@
+Checks on the default settings
+PASS  printed: pooled mean, deployment, treated side: ours 11559.483, target 11559.483
+PASS  printed: pooled mean, deployment, other side: ours 10241.322, target 10241.332
+PASS  printed: percent, deployment: ours 12.87, target 12.9
+PASS  printed: pooled mean, disclosure, treated side: ours 10593.643, target 10593.643
+PASS  printed: pooled mean, disclosure, other side: ours 11200.683, target 11200.683
+PASS  printed: percent, disclosure: ours -5.42, target -5.4
+PASS  printed: percent, group 1 against group 3: ours 12.18, target 12.2
+PASS  printed: percent, group 2 against group 4: ours 13.28, target 13.3
+PASS  printed: percent, group 1 against group 2: ours -5.64, target -5.6
+PASS  printed: percent, group 3 against group 4: ours -4.71, target -4.7
+PASS  printed: Table 1 Panel C group 1 = experiment mean minus prior mean: ours 1811.313, target 1811.312
+PASS  printed: Table 1 Panel C group 2 = experiment mean minus prior mean: ours 2316.901, target 2316.901
+PASS  printed: Table 1 Panel C group 3 = experiment mean minus prior mean: ours 380.388, target 380.388
+PASS  printed: Table 1 Panel C group 4 = experiment mean minus prior mean: ours 909.985, target 909.985
+PASS  made-up: largest gap, employee job performance vs generator: ours 0.0, target 0.0
+PASS  made-up: largest gap, employee prior performance vs generator: ours 0.0, target 0.0
+PASS  made-up: group of each employee vs generator: ours 0, target 0
+PASS  made-up: employees kept: ours 265, target 265
+PASS  made-up: deployment percent vs generator: ours 12.860025, target 12.860025
+PASS  made-up: Table 2 col 1 coefficient vs statsmodels: ours 1518.318534, target 1518.318534
+PASS  made-up: Table 2 col 1 robust SE vs statsmodels: ours 69.039451, target 69.039451
+PASS  made-up: Table 2 col 2 coefficient vs statsmodels: ours 0.139224, target 0.139224
+PASS  made-up: Table 2 col 2 robust SE vs statsmodels: ours 0.006593, target 0.006593
+PASS  made-up: Table 2 col 3 coefficient vs statsmodels: ours 1528.346912, target 1528.346912
+PASS  made-up: Table 2 col 3 robust SE vs statsmodels: ours 69.045081, target 69.045081
+PASS  made-up: Table 2 col 4 coefficient vs statsmodels: ours -431.506859, target -431.506859
+PASS  made-up: Table 2 col 4 robust SE vs statsmodels: ours 114.250252, target 114.250252
+PASS  made-up: Table 2 col 5 coefficient vs statsmodels: ours -0.039042, target -0.039042
+PASS  made-up: Table 2 col 5 robust SE vs statsmodels: ours 0.010592, target 0.010592
+PASS  made-up: Table 2 col 6 coefficient vs statsmodels: ours -376.686943, target -376.686943
+PASS  made-up: Table 2 col 6 robust SE vs statsmodels: ours 115.055467, target 115.055467
+PASS  option blank_amount=zero: made-up: largest gap, employee job performance vs generator: ours 0.0, target 0.0
+PASS  option blank_amount=zero: made-up: deployment percent vs generator: ours 12.843266, target 12.843266
+
+Planted errors (each must make at least one check fail)
+PASS  P1 wrong filter: prior month taken into the experiment window: 15 checks fail, first: made-up: largest gap, employee job performance vs generator
+PASS  P2 wrong pooling: groups 1 and 3 against 2 and 4 for the deployment effect: 10 checks fail, first: printed: pooled mean, deployment, treated side
+PASS  P3 wrong aggregation: mean of the two group means: 6 checks fail, first: printed: pooled mean, deployment, treated side
+PASS  P4 wrong merge key: employee attributes joined by row order: 15 checks fail, first: made-up: largest gap, employee job performance vs generator
+PASS  P6 wrong regressors: prior performance kept in the difference columns (Table 2 columns 3 and 6): 4 checks fail, first: made-up: Table 2 col 3 coefficient vs statsmodels
+PASS  P5 several rows for one employee and day (payments not summed per day): the run stops
+
+ALL PASS
