@@ -5,8 +5,8 @@
 | Study | The Janus face of artificial intelligence feedback: Deployment versus disclosure effects on employee performance |
 | Authors | Siliang Tong, Nan Jia, Xueming Luo and Zheng Fang, 2021 |
 | Version used | Strategic Management Journal 42(9), 1600-1631, first published 30 June 2021, https://doi.org/10.1002/smj.3322 (the publisher's page with the full text) |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: code written from the paper for every step from the company's records to the main number, tested on made-up files; mark "our code, never run on the authors' data" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: code written from the paper for every step from the company's records to the main number, tested on made-up files; mark "our code, never run on the authors' data" |
 | Date | 28 December 2026 |
 | Done by | Claude Opus 5.5, under the census project's improvement protocol |
 | Cost | 3.63 dollars at API list prices: 1.73 for the searches, the code and its checks and 1.90 for the second check and this repository |
